@@ -1,0 +1,89 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 24px 16px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  background: linear-gradient(135deg, #1e3a8a, #6d28d9);
+  color: #1f2937;
+}
+
+.quiz-card {
+  width: 100%;
+  max-width: 640px;
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 28px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.25);
+}
+
+h1 { margin: 0 0 4px; text-align: center; color: #312e81; }
+.subtitle { margin: 0 0 20px; text-align: center; color: #6b7280; }
+
+.question {
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  margin: 0 0 16px;
+  padding: 14px 16px;
+}
+.question legend { font-weight: 600; padding: 0 6px; }
+
+.question label {
+  display: block;
+  margin: 8px 0;
+  padding: 10px 12px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s, border-color 0.2s;
+}
+.question label:hover { background: #eef2ff; border-color: #a5b4fc; }
+.question input { margin-right: 8px; accent-color: #4f46e5; }
+
+.question.unanswered { border-color: #dc2626; background: #fef2f2; }
+.question label.correct { background: #dcfce7; border-color: #16a34a; }
+.question label.wrong { background: #fee2e2; border-color: #dc2626; }
+
+.message { min-height: 22px; margin: 0 0 12px; text-align: center; color: #dc2626; font-weight: 600; }
+
+.actions { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+
+button {
+  padding: 12px 28px;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #fff;
+  background: #4f46e5;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.15s;
+}
+button:hover:not(:disabled) { background: #3730a3; transform: translateY(-2px); }
+button:disabled { background: #9ca3af; cursor: not-allowed; }
+button.secondary { background: #0f766e; }
+button.secondary:hover { background: #115e59; }
+button:focus-visible, input:focus-visible { outline: 3px solid #f59e0b; outline-offset: 2px; }
+
+.result {
+  margin-top: 20px;
+  padding: 16px;
+  text-align: center;
+  border-radius: 12px;
+  background: #f5f3ff;
+}
+.result.high { background: #dcfce7; }
+.result.low { background: #fef3c7; }
+.score { margin: 0 0 6px; font-size: 2rem; font-weight: 700; color: #312e81; }
+
+[hidden] { display: none !important; }
+
+@media (max-width: 480px) {
+  .quiz-card { padding: 18px; }
+  h1 { font-size: 1.5rem; }
+  button { width: 100%; }
+}

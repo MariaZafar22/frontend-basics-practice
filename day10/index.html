@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Counter App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="counter-card">
+    <h1>My Counter App</h1>
+
+    <div id="count" class="count zero" aria-live="polite">0</div>
+
+    <div class="buttons">
+      <button id="decrease" class="btn decrease">Decrease</button>
+      <button id="reset" class="btn reset">Reset</button>
+      <button id="increase" class="btn increase">Increase</button>
+      <button id="increase5" class="btn increase5">+5</button>
+    </div>
+
+    <label class="option">
+      <input type="checkbox" id="no-negative"> Don't go below 0
+    </label>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
